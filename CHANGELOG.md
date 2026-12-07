@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 2026-12-07 · cotizar-instrumentacion-geokon v1.0
+- Skill nuevo para Geokon, armado con ~35 Sales Acknowledgements de 2026, la lista Geokon 2025 (REV-L 25), cotizaciones enviadas en 2026 y las cartas de representación.
+- Descuentos por categoría (×0.80 sensores y cables, ×0.90 lectoras, ×0.84-0.94 asentamiento, ×1.00 IPI), flete en el acknowledgement (mediana ~9%), Net 60, despacho en ~2 semanas.
+- Referencias de venta (×1.50-1.70 sobre costo neto Geokon) y condiciones habituales.
+- Alerta: las cartas de Geokon dicen "authorized agent" (no exclusivo) y la última venció en set-2026.
+
 ## 2026-12-07 · cotizar-equipos-controls v1.4
 - Las cotizaciones se guardan en `C:\Users\DANIEL\Desktop\Daniel Claude\Geomec\Area comercial\` (antes: "carpeta claude/ del proyecto", que no existía).
 - Ruta completa del COTIZADOR y nombre correcto del documento de reglas (`como-cotizar-geomec.md`).
