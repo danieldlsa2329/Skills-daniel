@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 2026-12-07 · cotizar-equipos-controls v1.4
+- Las cotizaciones se guardan en `C:\Users\DANIEL\Desktop\Daniel Claude\Geomec\Area comercial\` (antes: "carpeta claude/ del proyecto", que no existía).
+- Ruta completa del COTIZADOR y nombre correcto del documento de reglas (`como-cotizar-geomec.md`).
+
 ## 2026-12-07 · cotizar-equipos-controls v1.3
 - Datos reales de ~50 confirmaciones de pedido de Controls (2025-2026): factores por basket confirmados (B1 ×0.77, B2 ×0.82), B3 y B7 consistentes, B4 pendiente de un caso real.
 - Descuento extra: ya no se asume 10% fijo. Visto entre 5% y ~15% según el pedido (11 de 18 pedidos mayores a USD 5k). Mejor caso = basket + 5%.

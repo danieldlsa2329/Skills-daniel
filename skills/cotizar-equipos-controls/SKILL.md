@@ -11,15 +11,15 @@ Daniel de la Sota es coordinador comercial de Geomecánica Latina S.A. (Perú) y
 - Ir **un paso a la vez**, con todo el detalle. No pasar al siguiente hasta cerrar el actual.
 - Decir los supuestos de forma explícita y dar avances concretos (tablas, montos, textos listos para enviar).
 - Al cerrar cada paso, decir qué falta confirmar y quién lo confirma: el cliente o Controls.
-- Guardar la configuración y las decisiones en la carpeta `claude/` del proyecto "Area comercial" como `cotizacion-<equipo>-<cliente>.md`. Si no está claro dónde queda esa carpeta en el chat actual, preguntarle a Daniel antes de guardar.
+- Guardar la configuración y las decisiones de cada cotización en `C:\Users\DANIEL\Desktop\Daniel Claude\Geomec\Area comercial\` como `cotizacion-<equipo>-<cliente>.md`. Si esa carpeta no está conectada en el chat, pedirle acceso a Daniel antes de guardar. Nunca guardar en los archivos de un Proyecto de Claude (Claude no puede escribir ahí).
 
 ## Fuentes (leerlas antes de empezar)
 - **Lista de precios oficial de Controls (la única fuente de precios):** el archivo que Controls envía directamente, hoy `NEW_DISTRIBUTOR_PRICE_LIST_US_JUNE_2026 (16.06.2026).xlsx`, hoja `Foglio1`, unos 5,000 productos, todo en USD a precio de lista ("Base Price"). No usar bases propias ni enriquecidas para precios. Si hay una lista más nueva de Controls, usar esa.
   - Columnas: `Finished Product Family Code` (familia, ej. 28) + `Name` (código, ej. WF4150); el código completo es "28-WF4150". `Finished Product SubFamily` (subfamilia), `Long Description - English (1/2)` (texto oficial en inglés), `Unit Price` (precio de LISTA en USD), `Sale Unit` (unidad de venta: "Numero" = por unidad, o "Pack of N"), `Pricing Group` (BASKET 1, 2, 3, 4 o 7) y `Commodity Code` (partida arancelaria).
   - No tiene columna de voltaje: el voltaje se lee en la descripción y en el sufijo del código.
   - Algunas descripciones vienen vacías, con etiquetas HTML o con saltos de línea "_x000D_": limpiarlas al leer y, si no se entiende qué incluye el equipo, verificar en la web de Controls.
-- Herramienta de costeo: `BASE COMERCIAL CONTROLS - Geomecanica.xlsx` (misma carpeta). Hojas COTIZADOR, KITS y PARAMETROS.
-- Documentos del proyecto: `claude/como-cotiza-controls.md` (reglas, condiciones, trampas) y `claude/portafolio-controls-group.md`.
+- Herramienta de costeo: `BASE COMERCIAL CONTROLS - Geomecanica.xlsx`, en `C:\Users\DANIEL\Desktop\geomec\INSTRUMENTACION GEOTECNICA\`. Hojas COTIZADOR, KITS y PARAMETROS.
+- Reglas y trampas de cotización: `como-cotizar-geomec.md`, en `C:\Users\DANIEL\Desktop\Daniel Claude\Geomec\Area comercial\`.
 - Web de Controls (controls-group.com): sirve para verificar si un código sigue vigente y qué incluye.
 - **Historial real de Geomecánica** (para precios de venta, plazos y descuentos reales; carpetas `X:\03_COMERCIAL` y `X:\05_LOGISTICA_E_IMPORTACIONES`):
   - Confirmaciones de pedido de Controls (ACK): `X:\05_LOGISTICA_E_IMPORTACIONES\03_CONFIRMACIONES_DE_PEDIDO_ACK\<año>\`. Muestran el precio neto real que cobró Controls.
