@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 2026-12-07 · cotizar-equipos-controls v1.5 y cotizar-instrumentacion-geokon v1.1
+- Nueva ruta de guardado: `C:\Users\DANIEL\Mi unidad\Daniel de la Sota\01_GEOMEC\01_COMERCIAL\` (carpeta principal en Google Drive, modo Replicar).
+- Nombres de archivo con la regla de `00_LEEME.md`: `AAAA-MM-DD_cotizacion-..._v1.md`.
+- Controls: el COTIZADOR (`BASE COMERCIAL CONTROLS - Geomecanica.xlsx`) ahora está en `01_COMERCIAL\INSTRUMENTACION GEOTECNICA\`.
+
 ## 2026-12-07 · cotizar-instrumentacion-geokon v1.0
 - Skill nuevo para Geokon, armado con ~35 Sales Acknowledgements de 2026, la lista Geokon 2025 (REV-L 25), cotizaciones enviadas en 2026 y las cartas de representación.
 - Descuentos por categoría (×0.80 sensores y cables, ×0.90 lectoras, ×0.84-0.94 asentamiento, ×1.00 IPI), flete en el acknowledgement (mediana ~9%), Net 60, despacho en ~2 semanas.

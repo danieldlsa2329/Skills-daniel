@@ -11,7 +11,7 @@ Daniel de la Sota es coordinador comercial de Geomecánica Latina S.A. (Perú), 
 - Ir **un paso a la vez**, con todo el detalle. No pasar al siguiente hasta cerrar el actual.
 - Decir los supuestos de forma explícita y dar avances concretos (tablas, montos, textos listos para enviar).
 - Al cerrar cada paso, decir qué falta confirmar y quién lo confirma: el cliente o Geokon.
-- Guardar la configuración y las decisiones de cada cotización en `C:\Users\DANIEL\Desktop\Daniel Claude\Geomec\Area comercial\` como `cotizacion-geokon-<instrumento>-<cliente>.md`. Si esa carpeta no está conectada en el chat, pedirle acceso a Daniel antes de guardar. Nunca guardar en los archivos de un Proyecto de Claude.
+- Guardar la configuración y las decisiones de cada cotización en `C:\Users\DANIEL\Mi unidad\Daniel de la Sota\01_GEOMEC\01_COMERCIAL\` como `AAAA-MM-DD_cotizacion-geokon-<instrumento>-<cliente>_v1.md` (regla de nombres de `00_LEEME.md`). Si esa carpeta no está conectada en el chat, pedirle acceso a Daniel antes de guardar. Nunca guardar en los archivos de un Proyecto de Claude.
 
 ## Fuentes (leerlas antes de empezar)
 - **Lista de precios Geokon (única fuente de precios):** hoy la más reciente en el archivo es `X:\03_COMERCIAL\02_MARCAS_Y_REPRESENTACIONES\LISTAS_DE_PRECIOS\Geokon-Price-List-2025-REV-L 25 01_May 2025.xlsx`.
@@ -23,7 +23,7 @@ Daniel de la Sota es coordinador comercial de Geomecánica Latina S.A. (Perú), 
   - Órdenes de compra a Geokon: `X:\05_LOGISTICA_E_IMPORTACIONES\02_ORDENES_DE_COMPRA_EMITIDAS\<año>\ORDENES DE COMPRA(S) EXTERIOR - IMPORTACIONES\` (número `I<año>-000NN`).
   - Cotizaciones enviadas: `X:\03_COMERCIAL\04_COTIZACIONES\<año>\01_PDF_ENVIADAS\` (formato proforma) y plantilla en `02_EDITABLES\FORMATO DE COTIZACIONES <año>_v1.xls`.
   - Fichas técnicas: `X:\03_COMERCIAL\02_MARCAS_Y_REPRESENTACIONES\GEOKON\FICHAS_TECNICAS\`. Cartas de representación: `...\GEOKON\CERTIFICADOS_DE_REPRESENTACION\`.
-  - Guía general y términos y condiciones: `como-cotizar-geomec.md`, en `C:\Users\DANIEL\Desktop\Daniel Claude\Geomec\Area comercial\`.
+  - Guía general y términos y condiciones: `como-cotizar-geomec.md`, en `C:\Users\DANIEL\Mi unidad\Daniel de la Sota\01_GEOMEC\01_COMERCIAL\`.
 
 **Si no puedes leer la lista o el historial** (carpeta no conectada): pide acceso o que Daniel adjunte el archivo. **Nunca cotices con precios de memoria ni estimados.**
 
