@@ -21,6 +21,12 @@ Daniel de la Sota es coordinador comercial de Geomecánica Latina S.A. (Perú) y
 - Herramienta de costeo: `BASE COMERCIAL CONTROLS - Geomecanica.xlsx` (misma carpeta). Hojas COTIZADOR, KITS y PARAMETROS.
 - Documentos del proyecto: `claude/como-cotiza-controls.md` (reglas, condiciones, trampas) y `claude/portafolio-controls-group.md`.
 - Web de Controls (controls-group.com): sirve para verificar si un código sigue vigente y qué incluye.
+- **Historial real de Geomecánica** (para precios de venta, plazos y descuentos reales; carpetas `X:\03_COMERCIAL` y `X:\05_LOGISTICA_E_IMPORTACIONES`):
+  - Confirmaciones de pedido de Controls (ACK): `X:\05_LOGISTICA_E_IMPORTACIONES\03_CONFIRMACIONES_DE_PEDIDO_ACK\<año>\`. Muestran el precio neto real que cobró Controls.
+  - Órdenes de compra a Controls: `X:\05_LOGISTICA_E_IMPORTACIONES\02_ORDENES_DE_COMPRA_EMITIDAS\<año>\ORDENES DE COMPRA(S) EXTERIOR - IMPORTACIONES\` (número `I<año>-000NN`).
+  - Costeos de importación: `X:\05_LOGISTICA_E_IMPORTACIONES\08_COSTEO_DE_IMPORTACIONES\<año>\` (hasta 2024).
+  - Cotizaciones enviadas a clientes: `X:\03_COMERCIAL\04_COTIZACIONES\<año>\01_PDF_ENVIADAS\` y plantilla en `02_EDITABLES\FORMATO DE COTIZACIONES <año>_v1.xls`.
+  - Listas antiguas: `X:\03_COMERCIAL\02_MARCAS_Y_REPRESENTACIONES\LISTAS_DE_PRECIOS\`. Ojo: la lista de junio 2025 tiene precios con errores de dígitos (hay ítems 10 veces más baratos o más caros); no usarla para costear.
 
 **Si no puedes leer la lista oficial o el COTIZADOR** (la carpeta no está conectada en este chat): pide acceso a la carpeta o que Daniel adjunte el archivo. **Nunca cotices con precios de memoria ni estimados.**
 
@@ -53,14 +59,21 @@ Presentar una tabla con: qué es, código, cantidad y precio de lista. Explicar 
 
 ## Paso 2B: costeo estimado (siempre en rango)
 - El basket de cada código es la columna `Pricing Group` de la lista oficial.
-- Costo EXW Liscate = Lista × (1 − descuento del basket) × (0.90 si Controls concede el 10% extra).
-- **Datos vigentes (actualizado: dic-2026):** BASKET 1 = 23%, BASKET 2 = 18%, BASKET 3 = 13%. Los baskets 4 y 7 son desconocidos: preguntarlos a Controls y pedirle a Daniel que actualice el skill cuando los tenga.
-- Embalaje: +3.5% del neto.
-- Dar dos montos: peor caso (solo basket) y mejor caso (basket + 10% extra).
-- Para el precio puesto en Lima, usar el COTIZADOR (importación 25% provisional, margen, TC, IGV). Avisar que el % de importación todavía es provisional.
+- Costo EXW Liscate = Lista × factor del basket × (1 − descuento extra, si lo hay).
+- **Datos vigentes (actualizado: dic-2026; revisados contra ~50 confirmaciones de Controls de 2025-2026):**
+  - Factor por basket: BASKET 1 = ×0.77 (23%) y BASKET 2 = ×0.82 (18%), confirmados en decenas de ítems. BASKET 3 = ×0.87 (13%) y BASKET 7 = ×1.00 (sin descuento), consistentes con los pocos casos vistos. BASKET 4 = ×0.90 (10%), tomado de la tabla interna de Geomec, sin ningún caso real todavía: verificarlo en la cotización de Controls.
+  - **Descuento extra:** no es automático ni fijo; Controls lo da por pedido y lo indica como "X% extra discount included" (el precio unitario ya lo incluye). Visto: 5% (equipos de carga puntual, corte directo), 7% (pedido de stock de ~USD 13k), 12-13% (equipos triaxiales de USD 13k-87k) y ~15% (proyecto de ~USD 34k). Lo obtuvieron 11 de 18 pedidos mayores a USD 5k; en pedidos chicos es raro.
+  - **Embalaje:** 3.5% del neto, mínimo USD 25 (hubo una excepción de 2.5%).
+  - **Condiciones de Controls:** EXW Liscate (los repuestos chicos van por courier DAP); pago por transferencia a 30 días.
+  - **Plazo de Controls (ex works):** equipos de más de USD 3k, mediana 9 semanas (rango 5-13); repuestos en stock, ~1 semana. Geomec suele ofrecer al cliente 10-13 semanas para equipos importados.
+  - **Cambio de lista:** en 2026 Controls aplicó los precios nuevos desde mayo, antes de la fecha oficial de la lista (16-jun). Confirmar con Pietro qué lista aplica cuando se está cerca de un cambio.
+- Dar dos montos: **peor caso** (solo basket) y **mejor caso** (basket + 5% extra, lo más frecuente). Solo en proyectos grandes (más de USD 30k) o con competencia, plantear pedir 10-13%.
+- Para el precio puesto en Lima, usar el COTIZADOR (margen, TC, IGV). Costos de importación sin IGV (el IGV es crédito fiscal), según los costeos reales de 2023-2024: aéreo de USD 3k-6k ≈ +15-17%; aéreo menor a USD 1.2k ≈ +25-40%; marítimo de ~USD 34k ≈ +6%; piezas voluminosas y baratas (tubos, manguitos) pueden duplicar o triplicar su costo. Ad valorem: 0% en la mayoría de equipos (partida 9024), 4-6% en algunos accesorios. El 25% del COTIZADOR es un promedio prudente: ajustarlo según el tamaño y el transporte del pedido, y avisar que estos datos son de 2023-2024.
 - Los consumibles referenciales van aparte, con precio unitario por unidad de venta (columna `Sale Unit`: un "Pack of 100" es el precio del paquete, no de cada unidad), sin sumarlos al total.
 
 ## Paso 3: solicitud de cotización a Controls
+Flujo real en Geomec: cotización de Controls → orden de compra de importación (`I<año>-000NN`) → Controls responde con su confirmación de pedido (ACK), que hay que revisar apenas llega (códigos y cantidades), porque Controls pide reclamar cualquier diferencia de inmediato.
+
 Correo en inglés a Pietro Zandonai (pietro.zandonai@controls-group.com), cliente Geomecánica 21326. Debe incluir:
 - La lista exacta de códigos y cantidades, con la versión de voltaje correcta.
 - Las preguntas técnicas que el catálogo no resuelve: qué incluye cada equipo, conectores y compatibilidad con equipos de terceros, precisión y resolución, capacidades del software.
@@ -70,13 +83,20 @@ Correo en inglés a Pietro Zandonai (pietro.zandonai@controls-group.com), client
 
 ## Paso 4: revisar la cotización que devuelve Controls
 - Comparar ítem por ítem con lo pedido: códigos, voltajes y cantidades.
-- Calcular el factor cotizado / lista por ítem y verificar que coincida con el basket. Ver si aplicaron el 10% extra.
+- Calcular el factor cotizado / lista por ítem y verificar que coincida con el basket (0.77 / 0.82 / 0.87 / 0.90 / 1.00). Si es menor, ver qué % de descuento extra aplicaron; si es mayor, revisar si usaron una lista más nueva.
+- Verificar el embalaje (3.5%, mínimo USD 25).
 - Revisar la validez: hay que revalidar con Controls ANTES de ofertar al cliente si el cierre va a tomar tiempo.
 - Anotar el origen y la partida arancelaria por ítem para importaciones (el origen puede ser mixto: Italia, India, EE.UU., Reino Unido).
 - Antes de pagar, confirmar los datos bancarios por teléfono con Pietro (riesgo de fraude).
 
 ## Paso 5: oferta al cliente
-Armar la oferta en soles o USD con el COTIZADOR. Separar equipo principal, opcionales y consumibles referenciales. Indicar plazo, garantía (12 meses; 24 meses en la sección 50), condiciones y validez alineada con la de Controls.
+Armar la oferta en soles o USD con el COTIZADOR y la plantilla `FORMATO DE COTIZACIONES <año>_v1.xls`. Separar equipo principal, opcionales y consumibles referenciales. Indicar plazo, garantía (Controls da 12 meses; 24 meses en la sección 50), condiciones y validez alineada con la de Controls.
+- Numeración y archivo: `<AA><NNNN>-GLSA v.N`; guardar el PDF en `X:\03_COMERCIAL\04_COTIZACIONES\<año>\01_PDF_ENVIADAS\` como `<N°>_COTIZACIÓN_<EQUIPO>_CONTROLS_<año>_<versión>.pdf`.
+- **Referencias históricas de precio de venta (2026, sin IGV; son referencia, no política: Daniel decide el margen):**
+  - Equipo de carga puntual 32-D0550 desde stock: USD 5,990 (≈1.46 × lista 2026; ≈1.8 × costo EXW).
+  - Repuestos y accesorios: ≈2.5-3.3 × costo EXW (ej. placas cónicas 32-D0550/A7 a USD 280-290).
+  - Ventas a GeoXcava (empresa del grupo): ≈0.94 × lista (≈1.35 × costo EXW).
+- **Condiciones habituales de Geomec:** validez 30 días; pago 50% de adelanto y 50% contra entrega (desde stock, a veces 100% anticipado); garantía de 1 año ante el cliente; entrega en Lima (montos mayores a USD 1,000 en el almacén del cliente); plazo: stock 2 días a 3 semanas, importados 10-13 semanas. Descuentos especiales al cliente solo para montos mayores a USD 10,000 o más de 5 unidades (ej. −2.5%).
 
 Armarla como documento, siempre con esta estructura:
 1. Presentación breve de Geomecánica Latina como distribuidor de Controls Group.

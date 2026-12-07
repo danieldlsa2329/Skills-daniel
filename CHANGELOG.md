@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## 2026-12-07 · cotizar-equipos-controls v1.3
+- Datos reales de ~50 confirmaciones de pedido de Controls (2025-2026): factores por basket confirmados (B1 ×0.77, B2 ×0.82), B3 y B7 consistentes, B4 pendiente de un caso real.
+- Descuento extra: ya no se asume 10% fijo. Visto entre 5% y ~15% según el pedido (11 de 18 pedidos mayores a USD 5k). Mejor caso = basket + 5%.
+- Embalaje 3.5% con mínimo USD 25; EXW, pago a 30 días; plazo ex works mediana 9 semanas.
+- Aviso: Controls aplicó la lista 2026 desde mayo, antes de su fecha oficial.
+- Costos de importación reales (costeos 2023-2024) por tamaño y transporte.
+- Referencias de precios de venta y condiciones habituales de Geomec (cotizaciones 2026).
+- Rutas de las carpetas de Geomec (ACK, OC, costeos, cotizaciones, plantilla) y aviso sobre errores en la lista 2025.
+
 ## 2026-12-07 · cotizar-equipos-controls v1.2
 - Fuente de precios: ahora es la lista oficial que envía Controls (`NEW_DISTRIBUTOR_PRICE_LIST_US_JUNE_2026`, hoja Foglio1), no la base enriquecida propia.
 - Columnas mapeadas: familia + código, descripción, precio de lista, unidad de venta, basket (`Pricing Group`) y partida (`Commodity Code`).
