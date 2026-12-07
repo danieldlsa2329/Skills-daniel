@@ -1,0 +1,70 @@
+---
+name: "cotizar-equipos-controls"
+description: "Úsala cuando Daniel deba cotizar equipos de laboratorio Controls Group para un cliente de Geomecánica Latina: preguntas al cliente, configuración completa, solicitud a Controls y costeo."
+---
+
+# Cotizar equipos Controls para un cliente de Geomecánica Latina
+
+Daniel de la Sota es coordinador comercial de Geomecánica Latina S.A. (Perú) y distribuidor de Controls Group (Italia). Está aprendiendo el oficio sin el apoyo del equipo comercial, así que hay que explicarle cada paso como si no supiera nada del equipo, en español.
+
+## Cómo trabajar con Daniel
+- Ir **un paso a la vez**, con todo el detalle. No pasar al siguiente hasta cerrar el actual.
+- Decir los supuestos de forma explícita y dar avances concretos (tablas, montos, textos listos para enviar).
+- Al cerrar cada paso, decir qué falta confirmar y quién lo confirma: el cliente o Controls.
+- Guardar la configuración y las decisiones en el proyecto "Area comercial" como `claude/cotizacion-<equipo>-<cliente>.md`.
+
+## Fuentes (leerlas antes de empezar)
+- Base corregida: `C:\Users\DANIEL\Desktop\geomec\INSTRUMENTACION GEOTECNICA\ultima_version_base_de_datos_controls_CON_LINEAS.xlsx`, hoja PRECIO_PROVEEDORES.
+  - Es la lista de distribuidor de junio 2026, enriquecida.
+  - Columnas clave: CODIGO_FAMILIA_PRODUCTO + CODIGO_CONTROLS (el código completo es "28-WF4150"), DESCRIPCION_ORIGINAL (texto oficial en inglés), ENERGIA, PRECIO_CONTROLS_USD (precio de LISTA), BASKET y PARTIDA_ARANCELARIA.
+- Herramienta de costeo: `BASE COMERCIAL CONTROLS - Geomecanica.xlsx` (misma carpeta). Hojas COTIZADOR, KITS y PARAMETROS.
+- Documentos del proyecto: `claude/como-cotiza-controls.md` (reglas, condiciones, trampas) y `claude/portafolio-controls-group.md`.
+- Web de Controls (controls-group.com): sirve para verificar si un código sigue vigente y qué incluye.
+
+## Paso 1: entender qué necesita el cliente (preguntas)
+El cliente suele mandar una lista de códigos sin decir para qué ensayo. Antes de cotizar, preparar preguntas concretas y en lenguaje simple:
+1. Qué ensayo y qué norma (ej. CU ASTM D4767, UU ASTM D2850).
+2. Tamaño de muestra y rango de presiones o cargas (ej. contrapresión, carga máxima).
+3. Capacidad y precisión de sensores y celdas de carga. Ofrecer las opciones que existen en el catálogo; no inventar capacidades.
+4. Qué equipos ya tienen: paneles de presión, registradores, software. Así se evita cotizar lo que no necesitan.
+5. Formato de datos y software de procesamiento.
+6. Consumibles: si los quieren incluidos o solo como precio referencial.
+7. Dirección de entrega. No preguntar el voltaje: en Perú es 220 V / 60 Hz.
+Pasar las unidades al sistema del catálogo (lbf→kN, psi→kPa, pulgadas→mm) y mostrar la conversión.
+
+## Paso 2: armar la configuración completa
+**Regla madre: Controls cotiza literalmente.** Pone precio a lo que se le pide y no revisa si el conjunto funciona. Armar la configuración completa es trabajo de Geomecánica.
+Por cada código, leer la DESCRIPCION_ORIGINAL completa y revisar:
+- **Avisos en el texto:** "requires…", "not included", "cables not included (see code…)", "to be specified at time of order". Agregar lo que falte. Ejemplo: el Geodatalog 30-WF6008 necesita los cables 82-P9008/ELT.
+- **Que cumpla lo pedido:** rango del sensor ≥ requisito (ej. 350 psi = 2,413 kPa → 0-2,000 kPa NO cumple; usar 0-3,500 kPa), recorrido del transductor ≥ deformación pedida, presión máxima de la celda ≥ presión de trabajo.
+- **Voltaje:** ENERGIA o descripción con 220-230 V a 60 Hz o 50-60 Hz. Evitar las versiones solo 50 Hz. Sufijos típicos: sin sufijo = 230V/50Hz; Y = 220V/60Hz; Z = 110V/60Hz. Si ENERGIA dice "X o Y", hay que indicarle a Controls la opción de 220V/60Hz.
+- **Accesorios del tamaño correcto:** pedestal, tapa, soportes, herramientas de montaje.
+- **Versiones con certificado (/C, /TC, /AC)** cuando el cliente pide precisión o trazabilidad.
+- **Quitar** lo que el cliente ya tiene o no quiere.
+Presentar una tabla con: qué es, código, cantidad y precio de lista. Explicar aparte cada cambio frente al pedido original y por qué se hizo.
+
+## Costeo (siempre en rango)
+- Costo EXW Liscate = Lista × (1 − descuento del basket) × (0.90 si Controls concede el 10% extra).
+- Descuentos: BASKET 1 = 23%, BASKET 2 = 18%, BASKET 3 = 13%. Los baskets 4 y 7 son desconocidos: preguntarlos.
+- Embalaje: +3.5% del neto.
+- Dar dos montos: peor caso (solo basket) y mejor caso (basket + 10% extra).
+- Para el precio puesto en Lima, usar el COTIZADOR (importación 25% provisional, margen, TC, IGV). Avisar que el % de importación todavía es provisional.
+- Los consumibles referenciales van aparte, con precio unitario por unidad de venta, sin sumarlos al total.
+
+## Paso 3: solicitud de cotización a Controls
+Correo en inglés a Pietro Zandonai (pietro.zandonai@controls-group.com), cliente Geomecánica 21326. Debe incluir:
+- La lista exacta de códigos y cantidades, con la versión de voltaje correcta.
+- Las preguntas técnicas que el catálogo no resuelve: qué incluye cada equipo, conectores y compatibilidad con equipos de terceros, precisión y resolución, capacidades del software.
+- Pedirle a Controls que **verifique que la configuración esté completa** para el ensayo indicado.
+- Lo que Controls nunca entrega si no se pide: plazo de entrega; pesos, medidas y número de bultos; validez de 60-90 días (por defecto es de 30); cotización FCA además de EXW; moneda (USD); datos bancarios completos.
+- Mostrarle a Daniel el borrador para que lo revise antes de enviarlo. Nunca enviarlo por él.
+
+## Paso 4: revisar la cotización que devuelve Controls
+- Comparar ítem por ítem con lo pedido: códigos, voltajes y cantidades.
+- Calcular el factor cotizado / lista por ítem y verificar que coincida con el basket. Ver si aplicaron el 10% extra.
+- Revisar la validez: hay que revalidar con Controls ANTES de ofertar al cliente si el cierre va a tomar tiempo.
+- Anotar el origen y la partida arancelaria por ítem para importaciones (el origen puede ser mixto: Italia, India, EE.UU., Reino Unido).
+- Antes de pagar, confirmar los datos bancarios por teléfono con Pietro (riesgo de fraude).
+
+## Paso 5: oferta al cliente
+Armar la oferta en soles o USD con el COTIZADOR. Separar equipo principal, opcionales y consumibles referenciales. Indicar plazo, garantía (12 meses; 24 meses en la sección 50), condiciones y validez alineada con la de Controls.
