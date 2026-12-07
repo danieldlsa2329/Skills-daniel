@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 2026-12-07 · cotizar-equipos-controls v1.2
+- Fuente de precios: ahora es la lista oficial que envía Controls (`NEW_DISTRIBUTOR_PRICE_LIST_US_JUNE_2026`, hoja Foglio1), no la base enriquecida propia.
+- Columnas mapeadas: familia + código, descripción, precio de lista, unidad de venta, basket (`Pricing Group`) y partida (`Commodity Code`).
+- Voltaje: se lee de la descripción y del sufijo (la lista oficial no tiene columna de voltaje).
+- Aviso sobre packs: "Pack of N" es el precio del paquete.
+
 ## 2026-12-07 · cotizar-equipos-controls v1.1
 - Descripción ampliada: ahora cubre todo el ciclo, incluida la revisión de la cotización de Controls y la oferta.
 - Regla nueva: si no se puede leer la base de precios, pedir el archivo; nunca cotizar de memoria.

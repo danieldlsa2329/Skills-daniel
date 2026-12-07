@@ -14,16 +14,17 @@ Daniel de la Sota es coordinador comercial de Geomecánica Latina S.A. (Perú) y
 - Guardar la configuración y las decisiones en la carpeta `claude/` del proyecto "Area comercial" como `cotizacion-<equipo>-<cliente>.md`. Si no está claro dónde queda esa carpeta en el chat actual, preguntarle a Daniel antes de guardar.
 
 ## Fuentes (leerlas antes de empezar)
-- Base corregida: `C:\Users\DANIEL\Desktop\geomec\INSTRUMENTACION GEOTECNICA\ultima_version_base_de_datos_controls_CON_LINEAS.xlsx`, hoja PRECIO_PROVEEDORES.
-  - Es la lista de distribuidor de junio 2026, enriquecida.
-  - Columnas clave: CODIGO_FAMILIA_PRODUCTO + CODIGO_CONTROLS (el código completo es "28-WF4150"), DESCRIPCION_ORIGINAL (texto oficial en inglés), ENERGIA, PRECIO_CONTROLS_USD (precio de LISTA), BASKET y PARTIDA_ARANCELARIA.
+- **Lista de precios oficial de Controls (la única fuente de precios):** el archivo que Controls envía directamente, hoy `NEW_DISTRIBUTOR_PRICE_LIST_US_JUNE_2026 (16.06.2026).xlsx`, hoja `Foglio1`, unos 5,000 productos, todo en USD a precio de lista ("Base Price"). No usar bases propias ni enriquecidas para precios. Si hay una lista más nueva de Controls, usar esa.
+  - Columnas: `Finished Product Family Code` (familia, ej. 28) + `Name` (código, ej. WF4150); el código completo es "28-WF4150". `Finished Product SubFamily` (subfamilia), `Long Description - English (1/2)` (texto oficial en inglés), `Unit Price` (precio de LISTA en USD), `Sale Unit` (unidad de venta: "Numero" = por unidad, o "Pack of N"), `Pricing Group` (BASKET 1, 2, 3, 4 o 7) y `Commodity Code` (partida arancelaria).
+  - No tiene columna de voltaje: el voltaje se lee en la descripción y en el sufijo del código.
+  - Algunas descripciones vienen vacías, con etiquetas HTML o con saltos de línea "_x000D_": limpiarlas al leer y, si no se entiende qué incluye el equipo, verificar en la web de Controls.
 - Herramienta de costeo: `BASE COMERCIAL CONTROLS - Geomecanica.xlsx` (misma carpeta). Hojas COTIZADOR, KITS y PARAMETROS.
 - Documentos del proyecto: `claude/como-cotiza-controls.md` (reglas, condiciones, trampas) y `claude/portafolio-controls-group.md`.
 - Web de Controls (controls-group.com): sirve para verificar si un código sigue vigente y qué incluye.
 
-**Si no puedes leer la base o el COTIZADOR** (la carpeta no está conectada en este chat): pide acceso a la carpeta o que Daniel adjunte el archivo. **Nunca cotices con precios de memoria ni estimados.**
+**Si no puedes leer la lista oficial o el COTIZADOR** (la carpeta no está conectada en este chat): pide acceso a la carpeta o que Daniel adjunte el archivo. **Nunca cotices con precios de memoria ni estimados.**
 
-**Vigencia de la lista:** la base es la lista de distribuidor de junio 2026. Si tiene más de 12 meses o Controls anunció una lista nueva, avisarle a Daniel antes de costear.
+**Vigencia de la lista:** la lista actual es la de distribuidor de junio 2026. Si tiene más de 12 meses o Controls anunció una lista nueva, avisarle a Daniel antes de costear.
 
 ## Paso 1: entender qué necesita el cliente (preguntas)
 El cliente suele mandar una lista de códigos sin decir para qué ensayo. Antes de cotizar, preparar preguntas concretas y en lenguaje simple:
@@ -41,22 +42,23 @@ Pasar las unidades al sistema del catálogo (lbf→kN, psi→kPa, pulgadas→mm)
 
 ## Paso 2: armar la configuración completa
 **Regla madre: Controls cotiza literalmente.** Pone precio a lo que se le pide y no revisa si el conjunto funciona. Armar la configuración completa es trabajo de Geomecánica.
-Por cada código, leer la DESCRIPCION_ORIGINAL completa y revisar:
+Por cada código, leer la descripción completa (`Long Description - English`) y revisar:
 - **Avisos en el texto:** "requires…", "not included", "cables not included (see code…)", "to be specified at time of order". Agregar lo que falte. Ejemplo: el Geodatalog 30-WF6008 necesita los cables 82-P9008/ELT.
 - **Que cumpla lo pedido:** rango del sensor ≥ requisito (ej. 350 psi = 2,413 kPa → 0-2,000 kPa NO cumple; usar 0-3,500 kPa), recorrido del transductor ≥ deformación pedida, presión máxima de la celda ≥ presión de trabajo.
-- **Voltaje:** ENERGIA o descripción con 220-230 V a 60 Hz o 50-60 Hz. Evitar las versiones solo 50 Hz. Sufijos típicos: sin sufijo = 230V/50Hz; Y = 220V/60Hz; Z = 110V/60Hz. Si ENERGIA dice "X o Y", hay que indicarle a Controls la opción de 220V/60Hz.
+- **Voltaje:** buscar en la descripción 220-230 V a 60 Hz o 50-60 Hz. Evitar las versiones solo 50 Hz. Sufijos típicos: sin sufijo = 230V/50Hz; Y = 220V/60Hz; Z = 110V/60Hz. Si la descripción ofrece "X o Y", hay que indicarle a Controls la opción de 220V/60Hz.
 - **Accesorios del tamaño correcto:** pedestal, tapa, soportes, herramientas de montaje.
 - **Versiones con certificado (/C, /TC, /AC)** cuando el cliente pide precisión o trazabilidad.
 - **Quitar** lo que el cliente ya tiene o no quiere.
 Presentar una tabla con: qué es, código, cantidad y precio de lista. Explicar aparte cada cambio frente al pedido original y por qué se hizo.
 
 ## Paso 2B: costeo estimado (siempre en rango)
+- El basket de cada código es la columna `Pricing Group` de la lista oficial.
 - Costo EXW Liscate = Lista × (1 − descuento del basket) × (0.90 si Controls concede el 10% extra).
 - **Datos vigentes (actualizado: dic-2026):** BASKET 1 = 23%, BASKET 2 = 18%, BASKET 3 = 13%. Los baskets 4 y 7 son desconocidos: preguntarlos a Controls y pedirle a Daniel que actualice el skill cuando los tenga.
 - Embalaje: +3.5% del neto.
 - Dar dos montos: peor caso (solo basket) y mejor caso (basket + 10% extra).
 - Para el precio puesto en Lima, usar el COTIZADOR (importación 25% provisional, margen, TC, IGV). Avisar que el % de importación todavía es provisional.
-- Los consumibles referenciales van aparte, con precio unitario por unidad de venta, sin sumarlos al total.
+- Los consumibles referenciales van aparte, con precio unitario por unidad de venta (columna `Sale Unit`: un "Pack of 100" es el precio del paquete, no de cada unidad), sin sumarlos al total.
 
 ## Paso 3: solicitud de cotización a Controls
 Correo en inglés a Pietro Zandonai (pietro.zandonai@controls-group.com), cliente Geomecánica 21326. Debe incluir:
