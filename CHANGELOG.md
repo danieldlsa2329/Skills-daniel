@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 2026-12-09 · informe-capacitacion-geomec v1.0
+- Skill nuevo, armado con el informe de la capacitación «Inestabilidad del macizo rocoso» para Nexa (El Porvenir y Atacocha, nov-dic 2026).
+- Cinco pasos: tabla de verificación del expediente, conciliación en código (DNI/nombre, sesiones, horas, rúbrica GEO-REG-001), Excel con fórmulas, Word de 17 capítulos y 11 módulos con nota del editor, documento de pendientes.
+- Nomenclatura GP/GA, umbral 15.5 vs 16, cobertura «no calculable» sin padrón.
+- Repositorio de trabajo con scripts: `danieldlsa2329/Informe-capacitacion-Geomec`.
+
 ## 2026-12-07 · cotizar-equipos-controls v1.5 y cotizar-instrumentacion-geokon v1.1
 - Nueva ruta de guardado: `C:\Users\DANIEL\Mi unidad\Daniel de la Sota\01_GEOMEC\01_COMERCIAL\` (carpeta principal en Google Drive, modo Replicar).
 - Nombres de archivo con la regla de `00_LEEME.md`: `AAAA-MM-DD_cotizacion-..._v1.md`.
