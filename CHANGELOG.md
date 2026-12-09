@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 2026-12-09 · informe-capacitacion-geomec v1.1
+- Formato del Word según el modelo de informe Geomec (Pucamarca Rev. A): encabezado, pie con tres sedes, portada con REVISIÓN y CONTROL DE CAMBIOS, Cambria, tablas azules con «Tabla N:» y «Fuente:».
+- Regla de archivos: un solo documento por entregable, sin número de versión, sobrescrito en cada cambio; `_vN` solo cuando Daniel lo pide. Previas a `_to_delete/`.
+- Memo de pendientes dirigido a Gaither de la Sota y Rocío Arapa.
+
 ## 2026-12-09 · informe-capacitacion-geomec v1.0
 - Skill nuevo, armado con el informe de la capacitación «Inestabilidad del macizo rocoso» para Nexa (El Porvenir y Atacocha, nov-dic 2026).
 - Cinco pasos: tabla de verificación del expediente, conciliación en código (DNI/nombre, sesiones, horas, rúbrica GEO-REG-001), Excel con fórmulas, Word de 17 capítulos y 11 módulos con nota del editor, documento de pendientes.
